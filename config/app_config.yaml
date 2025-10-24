@@ -1,0 +1,25 @@
+# Model settings
+model_device: "auto"  # auto, cpu, cuda
+
+# Data settings
+data_dir: "data"
+output_dir: "output"
+max_image_size: 1024
+
+# Enhancement settings
+default_clahe_clip_limit: 2.0
+default_clahe_tile_size: 8
+default_contrast_alpha: 1.5
+default_brightness_beta: 30
+default_gamma: 1.2
+default_sharpen_strength: 1.0
+default_denoise_strength: 10.0
+
+# UI settings
+ui_theme: "light"
+ui_sidebar_width: 300
+ui_max_image_display_size: 512
+
+# Logging settings
+log_level: "INFO"
+log_file: null
